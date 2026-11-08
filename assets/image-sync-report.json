@@ -245,8 +245,8 @@
     {
       "model": "RTX 5080",
       "local": "assets/products/rtx-5080.webp",
-      "status": "kept-local-after-fetch-failure",
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.officinadigitale.com', port=443): Max retries exceeded with url: /46762-thickbox_default/nvidia-geforce-rtx-5080-founders-edition.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='www.officinadigitale.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "status": "downloaded",
+      "error": ""
     },
     {
       "model": "RTX 5070 Ti",
@@ -581,8 +581,8 @@
     {
       "model": "Insta360 X6",
       "local": "assets/products/insta360-x6.webp",
-      "status": "downloaded",
-      "error": ""
+      "status": "kept-local-after-fetch-failure",
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://camaralia.com/62607-zoom_producto/insta360-x6-camara-360-8k-con-triple-chip-ia.jpg"
     },
     {
       "model": "Insta360 Luna Ultra",
