@@ -1,6 +1,6 @@
 {
   "total": 105,
-  "local_present": 90,
+  "local_present": 91,
   "results": [
     {
       "model": "iPhone Duo",
@@ -318,31 +318,31 @@
       "model": "RX 7900 XTX",
       "local": "assets/products/rx-7900-xtx.webp",
       "status": "missing",
-      "error": "ValueError: not an image: text/html"
+      "error": "ValueError: not an image: text/html; charset=utf-8"
     },
     {
       "model": "RX 7900 XT",
       "local": "assets/products/rx-7900-xt.webp",
       "status": "missing",
-      "error": "ValueError: not an image: text/html"
+      "error": "ValueError: not an image: text/html; charset=utf-8"
     },
     {
       "model": "RX 7800 XT",
       "local": "assets/products/rx-7800-xt.webp",
       "status": "missing",
-      "error": "ValueError: not an image: text/html"
+      "error": "ValueError: not an image: text/html; charset=utf-8"
     },
     {
       "model": "RX 7700 XT",
       "local": "assets/products/rx-7700-xt.webp",
       "status": "missing",
-      "error": "ValueError: not an image: text/html"
+      "error": "ValueError: not an image: text/html; charset=utf-8"
     },
     {
       "model": "RX 7600",
       "local": "assets/products/rx-7600.webp",
       "status": "missing",
-      "error": "ValueError: not an image: text/html"
+      "error": "ValueError: not an image: text/html; charset=utf-8"
     },
     {
       "model": "Dyson Supersonic HD08",
@@ -539,8 +539,8 @@
     {
       "model": "DJI Neo 2",
       "local": "assets/products/dji-neo-2.webp",
-      "status": "downloaded",
-      "error": ""
+      "status": "kept-local-after-fetch-failure",
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www.komplettforetag.se', port=443): Read timed out. (read timeout=28)"
     },
     {
       "model": "DJI Avata 2",
@@ -587,8 +587,8 @@
     {
       "model": "Insta360 Luna Ultra",
       "local": "assets/products/insta360-luna-ultra.webp",
-      "status": "missing",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://media.studio7thailand.com/238026/insta360-luna-ultra-creator-bundle-stellar-white-6942590201808-3-square_medium.jpg"
+      "status": "downloaded",
+      "error": ""
     },
     {
       "model": "Insta360 X4 Air",
