@@ -539,8 +539,8 @@
     {
       "model": "DJI Neo 2",
       "local": "assets/products/dji-neo-2.webp",
-      "status": "kept-local-after-fetch-failure",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='www.komplettforetag.se', port=443): Read timed out. (read timeout=28)"
+      "status": "downloaded",
+      "error": ""
     },
     {
       "model": "DJI Avata 2",
@@ -587,8 +587,8 @@
     {
       "model": "Insta360 Luna Ultra",
       "local": "assets/products/insta360-luna-ultra.webp",
-      "status": "downloaded",
-      "error": ""
+      "status": "kept-local-after-fetch-failure",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://media.studio7thailand.com/238026/insta360-luna-ultra-creator-bundle-stellar-white-6942590201808-3-square_medium.jpg"
     },
     {
       "model": "Insta360 X4 Air",
