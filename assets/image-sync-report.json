@@ -125,8 +125,8 @@
     {
       "model": "iPad Air M2 11\"",
       "local": "assets/products/ipad-air-m2-11.webp",
-      "status": "downloaded",
-      "error": ""
+      "status": "kept-local-after-fetch-failure",
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://cdn.shopify.com/s/files/1/0714/9839/9780/files/71YQ09IrbeL_957a404f-39f7-4736-865c-01b76185fc97.jpg?v=1748881113"
     },
     {
       "model": "iPad Mini 6",
